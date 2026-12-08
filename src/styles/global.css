@@ -33,7 +33,8 @@ input {
 }
 
 /* Visually hidden utility (keeps controls in accessibility tree) */
-.visually-hidden:where(:not(:focus-within, :active)) {
+.visually-hidden:not(.skip-link),
+.skip-link.visually-hidden:where(:not(:focus-within, :active)) {
   position: absolute !important;
   clip-path: inset(50%) !important;
   overflow: hidden !important;
@@ -221,6 +222,7 @@ input {
 
 .lp-shell {
   min-block-size: 100dvh;
+  width: 100%;
   display: flex;
   flex-direction: column;
   padding: clamp(16px, 2.8vw, 34px) clamp(16px, 4vw, 48px) 28px;
@@ -368,6 +370,8 @@ input {
 
 .lp-main {
   flex: 1;
+  width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
 }
@@ -591,6 +595,11 @@ input {
   justify-content: space-between;
   gap: 20px;
   flex-wrap: wrap;
+}
+
+.featured-card-header > div {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .featured-kicker {
