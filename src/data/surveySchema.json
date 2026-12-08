@@ -1,0 +1,217 @@
+{
+  "formActionUrl": "https://docs.google.com/forms/d/e/1FAIpQLScV1laVwyKP7nUp4gMeWOUeewR17mH8jt5yuCLAnywwa-8QbQ/formResponse",
+  "questions": [
+    {
+      "id": 1,
+      "entryId": "entry.1974752641",
+      "type": "single",
+      "required": true,
+      "category": "Profile",
+      "prompt": "What is your age group?",
+      "options": [
+        "Below 18",
+        "18–25",
+        "26–35",
+        "36–50",
+        "Above 50"
+      ]
+    },
+    {
+      "id": 2,
+      "entryId": "entry.319104841",
+      "type": "single",
+      "required": true,
+      "category": "Profile",
+      "prompt": "What is your occupation?",
+      "options": [
+        "Student",
+        "Working Professional",
+        "Business Owner",
+        "Homemaker",
+        "Other"
+      ]
+    },
+    {
+      "id": 3,
+      "entryId": "entry.1617793512",
+      "type": "single",
+      "required": true,
+      "category": "Habits",
+      "prompt": "How often do you purchase from local small businesses?",
+      "options": [
+        "Daily",
+        "Weekly",
+        "Monthly",
+        "Rarely"
+      ]
+    },
+    {
+      "id": 4,
+      "entryId": "entry.796745716",
+      "type": "single",
+      "required": true,
+      "category": "Discovery",
+      "prompt": "How do you usually discover local businesses?",
+      "options": [
+        "Friends and Family",
+        "Google Search",
+        "Social Media",
+        "Walking around / Visiting shops",
+        "Other"
+      ]
+    },
+    {
+      "id": 5,
+      "entryId": "entry.1338028748",
+      "type": "single",
+      "required": true,
+      "category": "Discovery",
+      "prompt": "Do you search online before visiting a local shop?",
+      "options": [
+        "Yes",
+        "No",
+        "Sometimes"
+      ]
+    },
+    {
+      "id": 6,
+      "entryId": "entry.1458941959",
+      "type": "single",
+      "required": true,
+      "category": "Experience",
+      "prompt": "Have you ever visited a local business's website?",
+      "options": [
+        "Yes",
+        "No",
+        "Not sure"
+      ]
+    },
+    {
+      "id": 7,
+      "entryId": "entry.1784042094",
+      "type": "single",
+      "required": true,
+      "category": "Perspective",
+      "prompt": "Do you think local small businesses need their own websites?",
+      "options": [
+        "Yes",
+        "No",
+        "Maybe"
+      ]
+    },
+    {
+      "id": 8,
+      "entryId": "entry.73306370",
+      "type": "multiple",
+      "required": true,
+      "category": "Features",
+      "prompt": "What information would you like to find on a local business website?",
+      "instruction": "Select all that apply.",
+      "options": [
+        "Products and Services",
+        "Price List",
+        "Business Address and Location",
+        "Contact Details",
+        "Photos and Reviews"
+      ]
+    },
+    {
+      "id": 9,
+      "entryId": "entry.641693160",
+      "type": "single",
+      "required": true,
+      "category": "Preferences",
+      "prompt": "Would you prefer checking products and services online before visiting a shop?",
+      "options": [
+        "Yes",
+        "No",
+        "Depends on the business"
+      ]
+    },
+    {
+      "id": 10,
+      "entryId": "entry.2077012673",
+      "type": "single",
+      "required": true,
+      "category": "Perspective",
+      "prompt": "How important is it for a local business to have an online presence?",
+      "options": [
+        "Very Important",
+        "Important",
+        "Not Important",
+        "Not Sure"
+      ]
+    },
+    {
+      "id": 11,
+      "entryId": "entry.525883882",
+      "type": "single",
+      "required": true,
+      "category": "Trust",
+      "prompt": "Would a website make you more confident about a local business?",
+      "options": [
+        "Yes",
+        "No",
+        "Maybe"
+      ]
+    },
+    {
+      "id": 12,
+      "entryId": "entry.1521718123",
+      "type": "multiple",
+      "required": true,
+      "category": "Features",
+      "prompt": "Which features would you find most useful on a local business website?",
+      "instruction": "Select all that apply.",
+      "options": [
+        "WhatsApp Contact",
+        "Product Catalogue",
+        "Online Booking",
+        "Customer Reviews",
+        "Online Ordering",
+        "Google Maps Location"
+      ]
+    },
+    {
+      "id": 13,
+      "entryId": "entry.1582313350",
+      "type": "single",
+      "required": true,
+      "category": "Discovery",
+      "prompt": "Would you use a website to discover new businesses in your area?",
+      "options": [
+        "Yes",
+        "No",
+        "Maybe"
+      ]
+    },
+    {
+      "id": 14,
+      "entryId": "entry.935411140",
+      "type": "single",
+      "required": true,
+      "category": "Challenges",
+      "prompt": "What problems do you face when searching for local businesses online?",
+      "options": [
+        "Incorrect Information",
+        "No Website Available",
+        "No Product or Service Details",
+        "Difficulty Finding Contact Information",
+        "No Problems"
+      ]
+    },
+    {
+      "id": 15,
+      "entryId": "entry.885644955",
+      "type": "single",
+      "required": true,
+      "category": "Impact",
+      "prompt": "Do you think creating websites for local small businesses can help them grow?",
+      "options": [
+        "Yes",
+        "No",
+        "Maybe"
+      ]
+    }
+  ]
+}

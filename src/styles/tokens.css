@@ -1,0 +1,50 @@
+:root {
+  /* Core Palette */
+  --bg-primary: #faf7f5;
+  --bg-secondary: #fffdfc;
+  --warm-peach: #f1c1b2;
+  --soft-coral: #de9185;
+  --coral-deep: #c46a5d;
+  --blush-pink: #f4dde1;
+  --lavender: #e7dff0;
+  --warm-cream: #f3e9dc;
+  --pearl-cyan: #dceef2;
+
+  /* Typography Colors */
+  --text-primary: #292528;
+  --text-secondary: #685f66;
+  --text-muted: #7a7178;
+
+  /* Glass & Surfaces */
+  --glass-ivory: rgba(255, 253, 252, 0.74);
+  --glass-ivory-strong: rgba(255, 253, 252, 0.9);
+  --glass-pill: rgba(255, 253, 252, 0.84);
+  --border-subtle: rgba(80, 60, 60, 0.09);
+  --border-glass: rgba(255, 255, 255, 0.88);
+  --border-coral: rgba(222, 145, 133, 0.65);
+
+  /* Elevation & Shadows */
+  --shadow-ambient: 0 24px 64px -20px rgba(72, 48, 56, 0.1),
+    0 4px 16px -4px rgba(72, 48, 56, 0.04);
+  --shadow-card: 0 14px 38px -14px rgba(72, 48, 56, 0.09),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --shadow-card-hover: 0 24px 52px -14px rgba(96, 62, 72, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  --shadow-pill: 0 6px 18px -6px rgba(64, 44, 52, 0.1);
+  --shadow-cta: 0 14px 30px -10px rgba(41, 37, 40, 0.36);
+
+  /* Radii */
+  --radius-xl: 28px;
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+
+  /* Fonts */
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --font-editorial: 'Instrument Serif', Georgia, serif;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: linear(0, 0.45 18%, 1.04 42%, 0.99 70%, 1);
+}
